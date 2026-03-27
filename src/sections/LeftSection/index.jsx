@@ -3,15 +3,21 @@ import Navbar from "../Navbar";
 import Contact from "../Contact";
 
 const LeftSection = () => {
-    return (
-    <div className='px-5'>
-        <div className='sticky top-14 grid gap-y-5 lg:grid-rows-[35%_45%_20%] h-[87vh] '>
-          <Header />
+  return (
+    <div className="px-5 sticky top-0">
+      <div className="flex flex-col gap-6 h-screen py-14">
+
+        <Header />
+
+        <div className="flex-1">
           <Navbar />
-          <Contact />
         </div>
+
+        <Contact />
+
+      </div>
     </div>
-    )
+  )
 }
 
 export default LeftSection;

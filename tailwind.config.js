@@ -6,16 +6,20 @@ export default {
   ],
   theme: {
     extend: {
-      colors:{
-        primaryTitle: '#127369',
-        primaryContent: '#4C5958',
-        primarySubcontent: '#8AA6A3',
-        primaryBase: '#4C5958',
-        primaryAccent: '#10403B',
-        primaryBg: '#f6f6f6',
-      }
+      colors: {
+        primaryBg: "#0a0f1e",
+        primaryBase: "#94a3b8",
+        primaryTitle: "#60a5fa",
+        primaryAccent: "#93c5fd",
+        primarySubcontent: "#1e3a5f",
+        primaryCard: "#0f1f3d",
+        primaryBorder: "#1e40af",
+      },
+      fontFamily: {
+        mono: ['"JetBrains Mono"', 'monospace'],
+        display: ['"Space Mono"', 'monospace'],
+      },
     },
   },
   plugins: [],
 }
-

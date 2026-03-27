@@ -1,8 +1,11 @@
 import fileName from '../assets/resume.pdf';
+import profileImg from '../assets/profile.jpg';
+
 export const data = {
-    name: "Suriya Pinitkan",
-    title: "Software Developer · between jobs",
-    caption: "From concept to reality, bridging the gap with code, transforming ideas into tangible digital solutions.",
+    name: "Tatphong",
+    title: "Backend Developer · Currently studying",
+    caption: "ไม่มีใครเห็นโค้ดที่เขียน ไม่มีใครรู้ว่า API ทำงานหนักแค่ไหนแต่ทุกครั้งที่แอปโหลดเร็ว ทุกครั้งที่ข้อมูลถูกต้องนั่นคืองานของ Backend ที่ไม่เคยขอเครดิต",
     btnText:"View Resume",
     link: fileName,
+    image: profileImg
 }

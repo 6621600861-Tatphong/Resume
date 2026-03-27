@@ -13,7 +13,7 @@ const Experience = () => {
     const [isMouseEnter, setIsMouseEnter] = useState({});
     return (
     <div id={SECTION_ID}>
-        <div className="text-primaryAccent font-medium">Experience</div>
+        <div className="text-primaryAccent font-medium">Project</div>
         {
             data.map(({
                 date = "",
@@ -22,7 +22,7 @@ const Experience = () => {
                 materials =[],
                 descriptions= [],
                 skills= [],
-                picture= "",
+                image= "",
             }, index) => (
                     <div 
                         key={`${SECTION_ID}-${index}-${title.replaceAll(" ", "")}`}
@@ -32,7 +32,7 @@ const Experience = () => {
                     >
                         <div>
                             <FormattedDate isHighLight = {isMouseEnter [`${SECTION_ID}-${index}`]}>{date}</FormattedDate>
-                            <Picture picture={picture} title={title}/>
+                            <Picture image={image} title={title} />
                         </div>
                         <div className="grid gap-y-4">
                             <TitleLink isHighLight = {isMouseEnter [`${SECTION_ID}-${index}`]} title={title} link={link}/>

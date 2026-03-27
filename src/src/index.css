@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    @apply bg-primaryBg;
+    @apply text-primaryBase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #0a0f1e; }
+  ::-webkit-scrollbar-thumb { background: #1e40af; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #60a5fa; }
+}
+
+@layer components {
+  .nav-item {
+    @apply flex items-center gap-3 text-sm text-primaryBase cursor-pointer py-2 px-3 rounded-md transition-all duration-300;
+    position: relative;
+  }
+  .nav-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: #60a5fa;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+    border-radius: 2px;
+  }
+  .nav-item:hover::before { transform: scaleY(1); }
+  .nav-item:hover {
+    @apply text-primaryTitle pl-5;
+    background: rgba(15, 31, 61, 0.8);
+  }
+  .nav-item.active {
+    @apply text-primaryTitle pl-5;
+    background: rgba(15, 31, 61, 0.8);
+  }
+  .nav-item.active::before { transform: scaleY(1); }
+
+  .skill-badge {
+    @apply px-3 py-1 rounded text-xs font-medium;
+    background: rgba(30, 58, 95, 0.8);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    color: #93c5fd;
+    transition: all 0.2s ease;
+  }
+  .skill-badge:hover {
+    background: rgba(30, 64, 175, 0.4);
+    border-color: rgba(96, 165, 250, 0.5);
+    color: #60a5fa;
+    box-shadow: 0 0 10px rgba(96, 165, 250, 0.2);
+  }
+
+  .exp-card {
+    @apply rounded-lg px-4 py-6 transition-all duration-300;
+    border: 1px solid transparent;
+    display: grid;
+    grid-template-columns: 28% 72%;
+  }
+  .exp-card:hover {
+    background: rgba(15, 31, 61, 0.8);
+    border-color: rgba(30, 64, 175, 0.5);
+    box-shadow: 0 0 25px rgba(96, 165, 250, 0.08);
+  }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInUp { animation: fadeInUp 0.6s ease forwards; }
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.cursor-blink::after {
+  content: '_';
+  color: #60a5fa;
+  animation: blink 1s ease-in-out infinite;
+}
